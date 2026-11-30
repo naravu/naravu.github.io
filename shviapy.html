@@ -5,7 +5,7 @@
           Chassis: vm 🖴
 Chassis Asset Tag: 7783-7084-3265-9085-8269-3286-77
        Machine ID: ca28fd2600df4422aa47c00aa83b8a79
-          Boot ID: 616aea2021de432490bd280b321b7f0f
+          Boot ID: f7fbee62236945d4ae93643ef75c8744
    Virtualization: microsoft
  Operating System: Ubuntu 26.04.1 LTS
            Kernel: Linux 7.0.0-1020-azure
@@ -16,43 +16,43 @@ Chassis Asset Tag: 7783-7084-3265-9085-8269-3286-77
  Hardware Version: Hyper-V UEFI Release v4.1
  Firmware Version: Hyper-V UEFI Release v4.1
     Firmware Date: Wed 2026-04-22
-     Firmware Age: 7month 1w 1d</pre>
+     Firmware Age: 7month 1w 2d</pre>
 <a name=network></a><b>Network Details</b><pre>docker0: flags=4099<UP,BROADCAST,MULTICAST>  mtu 1500
         inet 172.17.0.1  netmask 255.255.0.0  broadcast 172.17.255.255
-        ether 86:f0:84:69:13:08  txqueuelen 0  (Ethernet)
+        ether 46:c5:7e:6a:df:a3  txqueuelen 0  (Ethernet)
         RX packets 0  bytes 0 (0.0 B)
         RX errors 0  dropped 0  overruns 0  frame 0
         TX packets 0  bytes 0 (0.0 B)
         TX errors 0  dropped 2 overruns 0  carrier 0  collisions 0
 
-enP58388s1: flags=6211<UP,BROADCAST,RUNNING,SLAVE,MULTICAST>  mtu 1500
-        ether 7c:ed:8d:c7:5e:99  txqueuelen 1000  (Ethernet)
-        RX packets 1777  bytes 2176355 (2.1 MB)
+enP39789s1: flags=6211<UP,BROADCAST,RUNNING,SLAVE,MULTICAST>  mtu 1500
+        ether 00:0d:3a:9b:26:82  txqueuelen 1000  (Ethernet)
+        RX packets 1686  bytes 2120212 (2.1 MB)
         RX errors 0  dropped 0  overruns 0  frame 0
-        TX packets 1327  bytes 388293 (388.2 KB)
+        TX packets 1334  bytes 391097 (391.0 KB)
         TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
 
 eth0: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 1500
-        inet 10.1.0.104  netmask 255.255.240.0  broadcast 10.1.15.255
-        inet6 fe80::7eed:8dff:fec7:5e99  prefixlen 64  scopeid 0x20<link>
-        ether 7c:ed:8d:c7:5e:99  txqueuelen 1000  (Ethernet)
-        RX packets 8366  bytes 12495258 (12.4 MB)
+        inet 10.1.0.102  netmask 255.255.240.0  broadcast 10.1.15.255
+        inet6 fe80::20d:3aff:fe9b:2682  prefixlen 64  scopeid 0x20<link>
+        ether 00:0d:3a:9b:26:82  txqueuelen 1000  (Ethernet)
+        RX packets 1751  bytes 2545201 (2.5 MB)
         RX errors 0  dropped 0  overruns 0  frame 0
-        TX packets 1979  bytes 620438 (620.4 KB)
+        TX packets 1682  bytes 592651 (592.6 KB)
         TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
 
 lo: flags=73<UP,LOOPBACK,RUNNING>  mtu 65536
         inet 127.0.0.1  netmask 255.0.0.0
         inet6 ::1  prefixlen 128  scopeid 0x10<host>
         loop  txqueuelen 1000  (Local Loopback)
-        RX packets 574  bytes 59284 (59.2 KB)
+        RX packets 170  bytes 23297 (23.2 KB)
         RX errors 0  dropped 0  overruns 0  frame 0
-        TX packets 574  bytes 59284 (59.2 KB)
+        TX packets 170  bytes 23297 (23.2 KB)
         TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0</pre>
 <a name=swap></a><font face=serif size=2><b>Swap Details</b></font><pre>               total        used        free      shared  buff/cache   available
-Mem:            15Gi       896Mi        14Gi        44Mi       948Mi        14Gi
+Mem:            15Gi       896Mi        14Gi        44Mi       951Mi        14Gi
 Swap:          3.0Gi          0B       3.0Gi</pre>
-<a name=user></a><font face=serif size=2><b>Connected User Details</b></font><pre> 03:22:18 up 2 min,  0 users,  load average: 0.47, 0.22, 0.09
+<a name=user></a><font face=serif size=2><b>Connected User Details</b></font><pre> 03:49:59 up 2 min,  0 users,  load average: 0.42, 0.26, 0.11
 USER     TTY      FROM             LOGIN@   IDLE   JCPU   PCPU  WHAT</pre>
 <a name=fstab></a><font face=serif size=2><b>FStab Details</b></font><pre># CLOUD_IMG: This file was created/modified by the Cloud Image build process
 UUID=e35d8284-eb05-4a00-98b3-487a131894eb	/	 ext4	discard,commit=30,errors=remount-ro	0 1
@@ -120,6 +120,15 @@ ephemeral0	/mnt	auto	defaults,nofail,x-systemd.device-timeout=1s,_netdev,comment
 <td>/run/credentials/systemd-journald.service</td>
 </tr>
 <tr>
+<td>none</td>
+<td>tmpfs</td>
+<td>1.1M</td>
+<td>0</td>
+<td>1.1M</td>
+<td>0%</td>
+<td>/run/credentials/systemd-resolved.service</td>
+</tr>
+<tr>
 <td>/dev/sda13</td>
 <td>ext4</td>
 <td>1.1G</td>
@@ -162,7 +171,7 @@ ephemeral0	/mnt	auto	defaults,nofail,x-systemd.device-timeout=1s,_netdev,comment
 <td>0</td>
 <td>1.1M</td>
 <td>0%</td>
-<td>/run/credentials/systemd-resolved.service</td>
+<td>/run/credentials/getty@tty1.service</td>
 </tr>
 <tr>
 <td>none</td>
@@ -172,15 +181,6 @@ ephemeral0	/mnt	auto	defaults,nofail,x-systemd.device-timeout=1s,_netdev,comment
 <td>1.1M</td>
 <td>0%</td>
 <td>/run/credentials/serial-getty@ttyS0.service</td>
-</tr>
-<tr>
-<td>none</td>
-<td>tmpfs</td>
-<td>1.1M</td>
-<td>0</td>
-<td>1.1M</td>
-<td>0%</td>
-<td>/run/credentials/getty@tty1.service</td>
 </tr>
 </table>
 </td><td>
@@ -204,6 +204,9 @@ ephemeral0	/mnt	auto	defaults,nofail,x-systemd.device-timeout=1s,_netdev,comment
 <td>1.1M%</td><td><meter low=0.45 optimum=.2 high=0.75 value=0.011></meter>
 </td></tr>
 <tr>
+<td>1.1M%</td><td><meter low=0.45 optimum=.2 high=0.75 value=0.011></meter>
+</td></tr>
+<tr>
 <td>879M%</td><td><meter low=0.45 optimum=.2 high=0.75 value=8.79></meter>
 </td></tr>
 <tr>
@@ -214,9 +217,6 @@ ephemeral0	/mnt	auto	defaults,nofail,x-systemd.device-timeout=1s,_netdev,comment
 </td></tr>
 <tr>
 <td>1.7G%</td><td><meter low=0.45 optimum=.2 high=0.75 value=0.017></meter>
-</td></tr>
-<tr>
-<td>1.1M%</td><td><meter low=0.45 optimum=.2 high=0.75 value=0.011></meter>
 </td></tr>
 <tr>
 <td>1.1M%</td><td><meter low=0.45 optimum=.2 high=0.75 value=0.011></meter>
@@ -236,8 +236,8 @@ Destination     Gateway         Genmask         Flags   MSS Window  irtt Iface
 168.63.129.16   10.1.0.1        255.255.255.255 UGH       0 0          0 eth0
 169.254.169.254 10.1.0.1        255.255.255.255 UGH       0 0          0 eth0
 172.17.0.0      0.0.0.0         255.255.0.0     U         0 0          0 docker0</pre>
-<a name=port></a><font face=serif size=2><b>Listening Ports Details</b></font><pre>tcp        0      0 0.0.0.0:22              0.0.0.0:*               LISTEN      -                   
-tcp        0      0 127.0.0.53:53           0.0.0.0:*               LISTEN      -                   
+<a name=port></a><font face=serif size=2><b>Listening Ports Details</b></font><pre>tcp        0      0 127.0.0.53:53           0.0.0.0:*               LISTEN      -                   
+tcp        0      0 0.0.0.0:22              0.0.0.0:*               LISTEN      -                   
 tcp        0      0 127.0.0.54:53           0.0.0.0:*               LISTEN      -                   
 tcp6       0      0 :::22                   :::*                    LISTEN      -                   </pre>
 <a name=active></a><font face=serif size=2><b>Active Services</b></font><pre>  chrony.service                                        loaded    active   running chrony, an NTP client/server
@@ -245,8 +245,6 @@ tcp6       0      0 :::22                   :::*                    LISTEN      
   cron.service                                          loaded    active   running Regular background program processing daemon
   dbus.service                                          loaded    active   running D-Bus System Message Bus
   docker.service                                        loaded    active   running Docker Application Container Engine
-  egress-dns-resolver.service                           loaded    active   running Actions egress proxy DNS resolver
-  egress-outbound-proxy.service                         loaded    active   running Actions egress proxy outbound listener
   getty@tty1.service                                    loaded    active   running Getty on tty1
   hosted-compute-agent.service                          loaded    active   running Job that runs the Hosted Compute Agent
   hv-kvp-daemon.service                                 loaded    active   running Hyper-V KVP Protocol Daemon
@@ -462,30 +460,30 @@ tcp6       0      0 :::22                   :::*                    LISTEN      
 <a name=dmidecode></a><font face=serif size=2><b>System Details</b></font><pre># dmidecode 3.6
 Scanning /dev/mem for entry point.</pre>
 <a name=inxi></a><font face=serif size=2><b>System Details New</b></font><pre></pre>
-<a name=zombie></a><font face=serif size=2><b>Zombies</b></font><pre>runner      2980  0.0  0.0   7148  2292 ?        S    03:22   0:00 grep defunct</pre>
+<a name=zombie></a><font face=serif size=2><b>Zombies</b></font><pre>runner      2491  0.0  0.0   7148  2268 ?        S    03:49   0:00 grep defunct</pre>
 <a name=reboot></a><font face=serif size=2><b>Reboot</b></font><pre></pre>
 <a name=shut></a><font face=serif size=2><b>Shutdown</b></font><pre></pre>
 <a name=mem></a><font face=serif size=2><b>Memory Hog</b></font><pre>%MEM     PID    PPID USER     STAT COMMAND
 
- 0.7    2773    2754 runner   Sl   /home/runner/actions-runner/cached/2.338.2/bin/Runner.Worker spawnclient 142 145
+ 0.8    2187    2180 root     Sl   /tmp/provjobd361412163
 
- 0.7    2663    2659 root     Sl   /tmp/provjobd2974131944
+ 0.7    2284    2265 runner   Sl   /home/runner/actions-runner/cached/2.338.2/bin/Runner.Worker spawnclient 142 145
 
- 0.5    2754    2640 runner   Sl   /home/runner/actions-runner/cached/2.338.2/bin/Runner.Listener run
+ 0.5    2265    2155 runner   Sl   /home/runner/actions-runner/cached/2.338.2/bin/Runner.Listener run
 
- 0.4    2288       1 root     Ssl  /usr/bin/dockerd -H fd:// --containerd=/run/containerd/containerd.sock
+ 0.5    1573       1 root     Ssl  /usr/bin/dockerd -H fd:// --containerd=/run/containerd/containerd.sock
 
- 0.3    1107       1 root     Ss   php-fpm: master process (/etc/php/8.5/fpm/php-fpm.conf)</pre>
+ 0.3    1104       1 root     Ss   php-fpm: master process (/etc/php/8.5/fpm/php-fpm.conf)</pre>
 <a name=cpuh></a><font face=serif size=2><b>CPU Hog</b></font><pre>%CPU     PID    PPID USER     STAT COMMAND
 
-19.8    2773    2754 runner   Sl   /home/runner/actions-runner/cached/2.338.2/bin/Runner.Worker spawnclient 142 145
+24.6    2284    2265 runner   Sl   /home/runner/actions-runner/cached/2.338.2/bin/Runner.Worker spawnclient 142 145
 
-14.7    2947       1 root     Ss   /usr/lib/systemd/systemd-hostnamed
+17.8    2458       1 root     Ss   /usr/lib/systemd/systemd-hostnamed
 
- 7.6    2754    2640 runner   Sl   /home/runner/actions-runner/cached/2.338.2/bin/Runner.Listener run
+ 9.6    2265    2155 runner   Sl   /home/runner/actions-runner/cached/2.338.2/bin/Runner.Listener run
 
- 2.7       1       0 root     Ss   /sbin/init
+ 6.2    2453    2444 runner   S    python shviapy.py
 
- 2.7    2942    2932 runner   S    python shviapy.py</pre>
+ 2.3       1       0 root     Ss   /sbin/init</pre>
 <a name=dp></a><font face=serif size=2><b>Default Path</b></font><pre>/opt/hostedtoolcache/Python/3.15.2/x64/bin:/opt/hostedtoolcache/Python/3.15.2/x64:/snap/bin:/home/runner/.local/bin:/opt/pipx_bin:/home/runner/.cargo/bin:/home/runner/.config/composer/vendor/bin:/usr/local/.ghcup/bin:/home/runner/.dotnet/tools:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin</pre>
-<a name=copy></a><div id=foot><pre> &copy; Last OS update:  | Page update: Sun Nov 29 03:22:18 UTC 2026</pre></div><script>function myFunction() {  var x = document.getElementById("myDIV");  if (x.style.display === "none") {   x.style.display = "block";  } else {   x.style.display = "none";  }}</script></body></html>
+<a name=copy></a><div id=foot><pre> &copy; Last OS update:  | Page update: Mon Nov 30 03:49:59 UTC 2026</pre></div><script>function myFunction() {  var x = document.getElementById("myDIV");  if (x.style.display === "none") {   x.style.display = "block";  } else {   x.style.display = "none";  }}</script></body></html>
