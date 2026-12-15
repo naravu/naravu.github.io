@@ -5,7 +5,7 @@
           Chassis: vm 🖴
 Chassis Asset Tag: 7783-7084-3265-9085-8269-3286-77
        Machine ID: 88bf76acbc8c4b1db5b59f7a17812259
-          Boot ID: 400bcc9f9b4f4deda449edb7e606a4fa
+          Boot ID: 608850aed9db47c3a957064733a19c15
    Virtualization: microsoft
  Operating System: Ubuntu 26.04.1 LTS
            Kernel: Linux 7.0.0-1020-azure
@@ -16,43 +16,43 @@ Chassis Asset Tag: 7783-7084-3265-9085-8269-3286-77
  Hardware Version: Hyper-V UEFI Release v4.1
  Firmware Version: Hyper-V UEFI Release v4.1
     Firmware Date: Wed 2026-04-22
-     Firmware Age: 7month 3w 2d</pre>
+     Firmware Age: 7month 3w 3d</pre>
 <a name=network></a><b>Network Details</b><pre>docker0: flags=4099<UP,BROADCAST,MULTICAST>  mtu 1500
         inet 172.17.0.1  netmask 255.255.0.0  broadcast 172.17.255.255
-        ether c6:3c:f7:d5:0e:6f  txqueuelen 0  (Ethernet)
+        ether 7e:30:52:a5:65:0b  txqueuelen 0  (Ethernet)
         RX packets 0  bytes 0 (0.0 B)
         RX errors 0  dropped 0  overruns 0  frame 0
         TX packets 0  bytes 0 (0.0 B)
         TX errors 0  dropped 2 overruns 0  carrier 0  collisions 0
 
-enP55163s1: flags=6211<UP,BROADCAST,RUNNING,SLAVE,MULTICAST>  mtu 1500
-        ether 7c:1e:52:f7:5c:19  txqueuelen 1000  (Ethernet)
-        RX packets 3614  bytes 4504484 (4.5 MB)
+enP33955s1: flags=6211<UP,BROADCAST,RUNNING,SLAVE,MULTICAST>  mtu 1500
+        ether 00:0d:3a:4e:38:d5  txqueuelen 1000  (Ethernet)
+        RX packets 3641  bytes 4485568 (4.4 MB)
         RX errors 0  dropped 0  overruns 0  frame 0
-        TX packets 1476  bytes 463647 (463.6 KB)
+        TX packets 1442  bytes 464544 (464.5 KB)
         TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
 
 eth0: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 1500
-        inet 10.1.0.212  netmask 255.255.240.0  broadcast 10.1.15.255
-        inet6 fe80::7e1e:52ff:fef7:5c19  prefixlen 64  scopeid 0x20<link>
-        ether 7c:1e:52:f7:5c:19  txqueuelen 1000  (Ethernet)
-        RX packets 1312  bytes 4338900 (4.3 MB)
+        inet 10.1.0.111  netmask 255.255.240.0  broadcast 10.1.15.255
+        inet6 fe80::20d:3aff:fe4e:38d5  prefixlen 64  scopeid 0x20<link>
+        ether 00:0d:3a:4e:38:d5  txqueuelen 1000  (Ethernet)
+        RX packets 1324  bytes 4318702 (4.3 MB)
         RX errors 0  dropped 0  overruns 0  frame 0
-        TX packets 1324  bytes 453423 (453.4 KB)
+        TX packets 1271  bytes 453042 (453.0 KB)
         TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
 
 lo: flags=73<UP,LOOPBACK,RUNNING>  mtu 65536
         inet 127.0.0.1  netmask 255.0.0.0
         inet6 ::1  prefixlen 128  scopeid 0x10<host>
         loop  txqueuelen 1000  (Local Loopback)
-        RX packets 170  bytes 23485 (23.4 KB)
+        RX packets 206  bytes 26664 (26.6 KB)
         RX errors 0  dropped 0  overruns 0  frame 0
-        TX packets 170  bytes 23485 (23.4 KB)
+        TX packets 206  bytes 26664 (26.6 KB)
         TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0</pre>
 <a name=swap></a><font face=serif size=2><b>Swap Details</b></font><pre>               total        used        free      shared  buff/cache   available
-Mem:            15Gi       920Mi        14Gi        44Mi       965Mi        14Gi
+Mem:            15Gi       932Mi        14Gi        44Mi       839Mi        14Gi
 Swap:          3.0Gi          0B       3.0Gi</pre>
-<a name=user></a><font face=serif size=2><b>Connected User Details</b></font><pre> 10:19:25 up 0 min,  0 users,  load average: 1.53, 0.43, 0.15
+<a name=user></a><font face=serif size=2><b>Connected User Details</b></font><pre> 16:18:10 up 0 min,  0 users,  load average: 0.30, 0.07, 0.02
 USER     TTY      FROM             LOGIN@   IDLE   JCPU   PCPU  WHAT</pre>
 <a name=fstab></a><font face=serif size=2><b>FStab Details</b></font><pre># CLOUD_IMG: This file was created/modified by the Cloud Image build process
 UUID=e35d8284-eb05-4a00-98b3-487a131894eb	/	 ext4	discard,commit=30,errors=remount-ro	0 1
@@ -236,9 +236,9 @@ Destination     Gateway         Genmask         Flags   MSS Window  irtt Iface
 168.63.129.16   10.1.0.1        255.255.255.255 UGH       0 0          0 eth0
 169.254.169.254 10.1.0.1        255.255.255.255 UGH       0 0          0 eth0
 172.17.0.0      0.0.0.0         255.255.0.0     U         0 0          0 docker0</pre>
-<a name=port></a><font face=serif size=2><b>Listening Ports Details</b></font><pre>tcp        0      0 127.0.0.54:53           0.0.0.0:*               LISTEN      -                   
-tcp        0      0 0.0.0.0:22              0.0.0.0:*               LISTEN      -                   
+<a name=port></a><font face=serif size=2><b>Listening Ports Details</b></font><pre>tcp        0      0 0.0.0.0:22              0.0.0.0:*               LISTEN      -                   
 tcp        0      0 127.0.0.53:53           0.0.0.0:*               LISTEN      -                   
+tcp        0      0 127.0.0.54:53           0.0.0.0:*               LISTEN      -                   
 tcp6       0      0 :::22                   :::*                    LISTEN      -                   </pre>
 <a name=active></a><font face=serif size=2><b>Active Services</b></font><pre>  chrony.service                                              loaded    active   running       chrony, an NTP client/server
   containerd.service                                          loaded    active   running       containerd container runtime
@@ -462,30 +462,30 @@ tcp6       0      0 :::22                   :::*                    LISTEN      
 <a name=dmidecode></a><font face=serif size=2><b>System Details</b></font><pre># dmidecode 3.6
 Scanning /dev/mem for entry point.</pre>
 <a name=inxi></a><font face=serif size=2><b>System Details New</b></font><pre></pre>
-<a name=zombie></a><font face=serif size=2><b>Zombies</b></font><pre>runner      2268  0.0  0.0   7148  2288 ?        S    10:19   0:00 grep defunct</pre>
+<a name=zombie></a><font face=serif size=2><b>Zombies</b></font><pre>runner      2187  0.0  0.0   7148  2272 ?        S    16:18   0:00 grep defunct</pre>
 <a name=reboot></a><font face=serif size=2><b>Reboot</b></font><pre></pre>
 <a name=shut></a><font face=serif size=2><b>Shutdown</b></font><pre></pre>
 <a name=mem></a><font face=serif size=2><b>Memory Hog</b></font><pre>%MEM     PID    PPID USER     STAT COMMAND
 
- 0.8    2056    2037 runner   Sl   /home/runner/actions-runner/cached/2.338.2/bin/Runner.Worker spawnclient 142 145
+ 0.8    1967    1948 runner   Sl   /home/runner/actions-runner/cached/2.338.2/bin/Runner.Worker spawnclient 142 145
 
- 0.6    2001    1995 root     Sl   /tmp/provjobd3954486355
+ 0.6    1918    1908 root     Sl   /tmp/provjobd4170681899
 
- 0.5    2037    1982 runner   Sl   /home/runner/actions-runner/cached/2.338.2/bin/Runner.Listener run
+ 0.5    1948    1861 runner   Sl   /home/runner/actions-runner/cached/2.338.2/bin/Runner.Listener run
 
- 0.5    1374       1 root     Ssl  /usr/bin/dockerd -H fd:// --containerd=/run/containerd/containerd.sock
+ 0.5    1294       1 root     Ssl  /usr/bin/dockerd -H fd:// --containerd=/run/containerd/containerd.sock
 
- 0.3     929       1 root     Ss   php-fpm: master process (/etc/php/8.5/fpm/php-fpm.conf)</pre>
+ 0.3     925       1 root     Ss   php-fpm: master process (/etc/php/8.5/fpm/php-fpm.conf)</pre>
 <a name=cpuh></a><font face=serif size=2><b>CPU Hog</b></font><pre>%CPU     PID    PPID USER     STAT COMMAND
 
-17.7    2056    2037 runner   Sl   /home/runner/actions-runner/cached/2.338.2/bin/Runner.Worker spawnclient 142 145
+19.5    1967    1948 runner   Sl   /home/runner/actions-runner/cached/2.338.2/bin/Runner.Worker spawnclient 142 145
 
-11.1    2235       1 root     Ss   /usr/lib/systemd/systemd-hostnamed
+10.7       1       0 root     Ss   /sbin/init
 
- 7.7       1       0 root     Ss   /sbin/init
+10.0    2154       1 root     Ss   /usr/lib/systemd/systemd-hostnamed
 
- 6.5    2037    1982 runner   Sl   /home/runner/actions-runner/cached/2.338.2/bin/Runner.Listener run
+ 7.1    1948    1861 runner   Sl   /home/runner/actions-runner/cached/2.338.2/bin/Runner.Listener run
 
- 3.3    2230    2219 runner   S    python shviapy.py</pre>
+ 4.2    1292    1018 root     Sl   /usr/bin/python3 -u bin/WALinuxAgent-2.16.0.2-py3.12.egg -run-exthandlers</pre>
 <a name=dp></a><font face=serif size=2><b>Default Path</b></font><pre>/opt/hostedtoolcache/Python/3.15.2/x64/bin:/opt/hostedtoolcache/Python/3.15.2/x64:/snap/bin:/home/runner/.local/bin:/opt/pipx_bin:/home/runner/.cargo/bin:/home/runner/.config/composer/vendor/bin:/usr/local/.ghcup/bin:/home/runner/.dotnet/tools:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin</pre>
-<a name=copy></a><div id=foot><pre> &copy; Last OS update:  | Page update: Mon Dec 14 10:19:25 UTC 2026</pre></div><script>function myFunction() {  var x = document.getElementById("myDIV");  if (x.style.display === "none") {   x.style.display = "block";  } else {   x.style.display = "none";  }}</script></body></html>
+<a name=copy></a><div id=foot><pre> &copy; Last OS update:  | Page update: Tue Dec 15 16:18:10 UTC 2026</pre></div><script>function myFunction() {  var x = document.getElementById("myDIV");  if (x.style.display === "none") {   x.style.display = "block";  } else {   x.style.display = "none";  }}</script></body></html>
